@@ -1,0 +1,345 @@
+(footprint "SW_TS06-667-30-BK-100-G-SMT-TR"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "S1"
+		(at 0 2 0)
+		(layer "F.SilkS")
+		(uuid "37fa09ad-89f5-487c-a257-31ebc99fdb4a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TS06-667-30-BK-100-G-SMT-TR"
+		(at 13.8 4.885 0)
+		(layer "F.Fab")
+		(uuid "b384cc38-02d2-4ac4-9899-647be78b81cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a804057c-43a7-4343-98d4-4761e536778e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84af27fb-7c40-45f7-ae35-dd649f36a2fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "PARTREV" "1.0"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2902732d-5f39-4982-b8b9-999cde95fe05")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Cui Devices"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f32a8b1-6889-4a6d-b7b6-430a11a491a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "2.6 mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0fd6cd34-0009-4779-8fde-8f6d1f414457")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer Recommendations"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87fe4d3e-aa6b-4535-99d2-3096fc297842")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "ATMEGA328P-PU ")
+	(sheetfile "ATMEGA328P-PU.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3 -3)
+		(end -3 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6292925-9aba-45c9-9886-f3f4bcd27154")
+	)
+	(fp_line
+		(start -3 -1)
+		(end -3.1 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e2c4a4c8-7df9-444b-8ed3-69d0b1d84520")
+	)
+	(fp_line
+		(start -3 1)
+		(end -3.1 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f4c880d9-060d-4c8c-be7e-3aea335c92e5")
+	)
+	(fp_line
+		(start -3 1)
+		(end -3 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7cee9976-eee0-4e89-b47c-9ef99ebbaf3e")
+	)
+	(fp_line
+		(start -3 3)
+		(end 3 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "052bb19b-5253-43ba-a25f-5f5709866c48")
+	)
+	(fp_line
+		(start 3 -3)
+		(end -3 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "59320d91-232c-4675-b549-43d606e5f4a6")
+	)
+	(fp_line
+		(start 3 3)
+		(end 3 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a46e9982-fe85-4ab8-84aa-f1df54e40e8f")
+	)
+	(fp_line
+		(start -5.25 -3.6)
+		(end -5.25 3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ffce72a4-a680-4ec9-b25c-2d74ebf45291")
+	)
+	(fp_line
+		(start -5.25 3.6)
+		(end 5.25 3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a72d4d49-f2a8-4900-b3f9-3b4891a4377e")
+	)
+	(fp_line
+		(start 5.25 -3.6)
+		(end -5.25 -3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c46bcf9b-7ea1-4e87-b299-43f68bb5c360")
+	)
+	(fp_line
+		(start 5.25 3.6)
+		(end 5.25 -3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d57ea8f6-534a-4233-b5b0-0a3a49107e12")
+	)
+	(fp_line
+		(start -3.6 -1)
+		(end -3.6 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5a823096-568b-4b91-b049-a91ab3655bff")
+	)
+	(fp_line
+		(start -3.6 1)
+		(end -3 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "890d11d0-3bc3-4510-bcbb-38b3ea2db456")
+	)
+	(fp_line
+		(start -3 -3)
+		(end -3 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6f083f4c-2b11-4c76-88d6-f01cec83b3c7")
+	)
+	(fp_line
+		(start -3 -1)
+		(end -3.6 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f263f523-0373-41da-82e5-f2c848f5dcf9")
+	)
+	(fp_line
+		(start -3 1)
+		(end -3 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "32fa1cc9-54d6-4481-bf14-9cbe1a23bf5a")
+	)
+	(fp_line
+		(start -3 3)
+		(end 3 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c628a132-c36a-471b-8310-0177d9c18fcb")
+	)
+	(fp_line
+		(start 3 -3)
+		(end -3 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf7564ed-7888-46a3-99dd-dada38d77f86")
+	)
+	(fp_line
+		(start 3 3)
+		(end 3 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3441cd90-2d6a-4119-a0a5-f387176189a1")
+	)
+	(pad "1" smd rect
+		(at -4.2 -2.25)
+		(size 1.6 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "0555ef1b-b635-4b6a-b321-dbfce6038e21")
+	)
+	(pad "2" smd rect
+		(at 4.2 -2.25)
+		(size 1.6 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "ecf652a8-996a-41c2-9813-71b8090431c9")
+	)
+	(pad "3" smd rect
+		(at -4.2 2.25)
+		(size 1.6 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "874d36df-0adb-41be-bdec-d5e32efcccf6")
+	)
+	(pad "4" smd rect
+		(at 4.2 2.25)
+		(size 1.6 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "1e618554-96b0-4552-a8ae-bcd03576a8e7")
+	)
+	(pad "5" smd rect
+		(at -4.2 0)
+		(size 1.6 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "d931eee1-7ef6-4423-b502-a26a7cc232dd")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/STEP Files/CUI_DEVICES_TS06-667-30-BK-100-G-SMT-TR.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

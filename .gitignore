@@ -1,0 +1,7 @@
+﻿# KiCad local/temporary files
+*.zip
+*.bak
+*.pre_*.bak
+*.kicad_prl
+*.lck
+.history/

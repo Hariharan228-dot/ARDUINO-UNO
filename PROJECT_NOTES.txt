@@ -1,0 +1,14 @@
+﻿Arduino Uno R3 - KiCad project notes
+
+This is an editable KiCad recreation based on the public KiCad-Arduino-Boards project by Carlos Sabogal:
+https://github.com/sabogalc/KiCad-Arduino-Boards
+
+Important design note: this revision uses a USB-C receptacle, so it is an Uno R3-style recreation rather than a pin-for-pin, connector-identical OEM Arduino Uno R3.
+
+Validation performed with KiCad CLI 10.0.9 on 2026-12-29:
+- PCB DRC: 94 reported violations; 0 unconnected items.
+- Schematic ERC: 4 errors and 28 warnings.
+- DRC categories: 43 library footprint mismatches, 33 silkscreen overlaps, 10 courtyard overlaps, 4 silkscreen-over-copper, 2 silkscreen-edge-clearance, 2 dangling-via warnings.
+- ERC errors include power-input pins without a detected power-output driver. Library symbol mismatch warnings are also present.
+
+Do not treat this project as fabrication-ready until the DRC/ERC findings are reviewed and resolved. The design files are provided as an editable learning starting point; no original source files or GitHub repository were modified.

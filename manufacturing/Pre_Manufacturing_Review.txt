@@ -1,0 +1,35 @@
+﻿ARDUINO UNO PCB - FINAL PRE-MANUFACTURING CHECK
+Date: 2026-12-29
+Source: local KiCad project only. GitHub repository was not changed.
+
+AUTOMATED ELECTRICAL / PCB CHECKS
+- KiCad DRC: 0 violations; 0 unconnected items (final report attached).
+- KiCad ERC: 0 violations (final report attached).
+
+BOARD / FABRICATION DATA
+- Board outline centreline dimensions: 68.58 x 53.34 mm.
+- Nominal board thickness: 1.60 mm.
+- Minimum track width reported: 0.20 mm.
+- Minimum clearance reported: 0.1996 mm.
+- Minimum drill: 0.30 mm.
+- Drill report: 158 plated holes and 2 unplated holes.
+- Gerber files generated for F.Cu, B.Cu, paste, silkscreen, soldermask and Edge.Cuts.
+- Separate Excellon PTH and NPTH drill files generated.
+
+MECHANICAL REVIEW FINDINGS
+- The two NPTH holes detected are 0.65 mm USB-C connector shell/retention holes on J8, not chassis mounting holes.
+- No dedicated PCB mounting holes were detected in the footprint drill data. If the board must be mounted to an enclosure or standoffs, add and verify mounting holes before fabrication.
+- Board outline dimensions are consistent with the nominal 68.58 x 53.34 mm outline in the PCB file. This does not verify connector mating, enclosure fit, or component height clearances.
+
+3D MODEL LIMITATION
+- The installed KiCad 10 model library contains STEP models, while many footprints in this project still reference legacy .wrl model paths. The 3D PDF/STEP export therefore reports missing component models.
+- The local custom STEP models referenced by C1, C2 and S1 also could not be resolved from the project-relative path during this check.
+- Consequently, the exported 3D preview is incomplete and must not be used as a full mechanical-fit sign-off.
+
+RELEASE STATUS
+- Electrical DRC/ERC: PASS.
+- Gerber and drill generation: PASS (files generated; not independently checked by a fabrication-house CAM tool).
+- Mechanical release: NOT READY until mounting-hole requirements and missing 3D model references are resolved and connector/enclosure fit is checked.
+- Physical board operation is not tested; requires a manufactured PCB and bench tests.
+
+No edits were made to the source PCB/schematic during this inspection. Temporary 3D inspection files are separate from the source project.

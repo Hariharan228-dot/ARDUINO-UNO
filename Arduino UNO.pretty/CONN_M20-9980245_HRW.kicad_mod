@@ -1,0 +1,225 @@
+(footprint "CONN_M20-9980245_HRW"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(tags "M20-9980245 ")
+	(property "Reference" "J2"
+		(at 0 -4.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "630f3a13-3d4a-4030-87b8-d8a5d76dc21a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "M20-9980245"
+		(at 1.27 -1.27 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1b76b73d-2eb5-4004-9395-35e07ea418f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb01c553-3d11-44a6-8693-05e14fb3e82d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de50c5b0-c265-4f56-aa1e-151fb819066a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "Connector*:*_2x??_*")
+	(sheetname "Root")
+	(sheetfile "Arduino UNO.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.118 -3.6576)
+		(end -1.118 1.1176)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1155f0e5-c43f-43f5-a573-6bea43ce4040")
+	)
+	(fp_line
+		(start -1.245 -3.7846)
+		(end -1.245 1.2446)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "701cca47-def5-403c-b75c-af483c712912")
+	)
+	(fp_line
+		(start -1.245 1.2446)
+		(end 3.785 1.2446)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "83987d2a-08fc-4586-bf89-0a92bc6b64f2")
+	)
+	(fp_line
+		(start 3.785 -3.7846)
+		(end -1.245 -3.7846)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1299d105-484f-4dc4-a4f0-d66c0cff9a00")
+	)
+	(fp_line
+		(start 3.785 1.2446)
+		(end 3.785 -3.7846)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "426ec426-96f7-41c8-b6d2-629f50ec4300")
+	)
+	(fp_line
+		(start -1.118 1.1176)
+		(end 3.658 1.1176)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "263943d2-4049-4cd3-9f16-3031f03fbc2e")
+	)
+	(fp_line
+		(start -0.991 -3.5306)
+		(end -0.991 0.9906)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c8467550-85df-4a51-abbd-e2fe60ddcbef")
+	)
+	(fp_line
+		(start -0.991 0.9906)
+		(end 3.531 0.9906)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "20eda23f-6e2e-4d1f-a83f-a4ccf0e9b81c")
+	)
+	(fp_line
+		(start 3.531 -3.5306)
+		(end -0.991 -3.5306)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd796fe7-3ed2-4d47-9e63-a5f71a2cbd15")
+	)
+	(fp_line
+		(start 3.531 0.9906)
+		(end 3.531 -3.5306)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b7f84d4c-7fe5-4069-91d1-41aa55cf5e4e")
+	)
+	(fp_line
+		(start 3.658 -3.6576)
+		(end -1.118 -3.6576)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4197a46a-d923-4dc1-851f-0803fdb1ecab")
+	)
+	(fp_line
+		(start 3.658 1.1176)
+		(end 3.658 -3.6576)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d27914cd-516a-45e1-bb69-6b31fcb950ab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.27 -1.27 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4a1d5397-7bb8-481a-91fd-c2ab27182f16")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.4224 1.4224)
+		(drill 0.9144)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6324714a-1d93-4b8d-899b-b48381cea6dc")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -2.54)
+		(size 1.4224 1.4224)
+		(drill 0.9144)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "22b29112-6398-4502-8fb3-2b08c9ac9788")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 0)
+		(size 1.4224 1.4224)
+		(drill 0.9144)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c608921c-2e16-4112-adec-ac540c981154")
+	)
+	(pad "4" thru_hole circle
+		(at 2.54 -2.54)
+		(size 1.4224 1.4224)
+		(drill 0.9144)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f211b605-b27e-4986-b752-641ab6478bdc")
+	)
+	(embedded_fonts no)
+)
